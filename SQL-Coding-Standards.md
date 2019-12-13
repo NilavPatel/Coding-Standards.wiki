@@ -18,4 +18,9 @@
 ***
 5\. Use table alias in queries.  
    `Example: SELECT emp.EmployeeID, emp.Name FROM EMPLOYEES as emp`  
-   Alias name should be 3 characters long.
+   Alias name should be 3 characters long.  
+***
+6\. All SQL keywords should be in Upper case  
+    `Example: SELECT, INSERT, UPDATE, DELETE, FROM, WHERE, GROUP BY, ORDER BY, DESCENDING, IN, NULL, NOT, BETWEEN, INTO, SET, CREATE, ALTER, TABLE, ADD ,...`  
+
+

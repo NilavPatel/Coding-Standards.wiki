@@ -22,5 +22,7 @@
 ***
 6\. All SQL keywords should be in Upper case  
     `Example: SELECT, INSERT, UPDATE, DELETE, FROM, WHERE, GROUP BY, ORDER BY, DESCENDING, IN, NULL, NOT, BETWEEN, INTO, SET, CREATE, ALTER, TABLE, ADD ,...`  
+***
+7\. To check NULL values always use IS NOT NULL condition, do not use <> NULL.
 
 

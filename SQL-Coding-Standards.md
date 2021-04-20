@@ -1,13 +1,16 @@
 1\. Naming Conventions  
 >    1\. Table : Pascal case, end with 's'.    
 >       `Example: Products, Employees`  
->    2\. Stored Procedure: sp< table>__Action     
->       `Example: spProducts_GetProductDetails, spEmployees_GetActiveEmployeesList`  
+>    2\. Stored Procedure: usp_< table>__Action     
+>       `Example: usp_Products_GetProductDetails, usp_Employees_GetActiveEmployeesList`  
+>        As "sp_" is used for system designed sp.  
 >    3\. Column: If column is reference to another table then <anotherTable>ID     
 >       `Example: Employees table contains reference key of table Departments then add column DepartmentID in Employees
 >       table.`  
->    4\. Triggers: TR_< table>_Actions    
->       `Example: TR_Employees_Update`   
+>    4\. Triggers: tr_< table>_Actions    
+>       `Example: tr_Employees_Update`   
+>    5\. Views: vw_< Result>    
+>       `Example: vw_ActiveUsers`  
 ***
 2\. Every table must contains one primary key which has data type int or bigint.
 ***
